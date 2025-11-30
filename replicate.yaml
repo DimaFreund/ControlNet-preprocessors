@@ -1,0 +1,10 @@
+# replicate.yaml
+name: lineart-preprocessor
+version: 1.0.0
+runtime: python3.10
+handler: predict.py
+python_packages:
+  - controlnet-aux==0.0.7
+  - pillow
+  - numpy
+  - opencv-python-headless
